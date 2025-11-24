@@ -31,15 +31,13 @@ class Phone {
 }
 
 class iPhone extends Phone {
-  #password;
-
-  constructor(model, batteryLevel, numberOfCameras) {
-    super('Apple', model, batteryLevel);
+  constructor(model, password, numberOfCameras) {
+    super('Apple', model, password);
     this.numberOfCameras = numberOfCameras;
-    this.#password;
   }
 
   makeCall(number) {
+    this.batteryLevel -= 5;
     return `${number} using FaceTime audio`;
   }
 

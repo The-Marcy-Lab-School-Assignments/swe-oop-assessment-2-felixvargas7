@@ -65,7 +65,7 @@ class Bank {
   }
 
   findAccount(accountNumber) {
-    const accountFind = this.accounts.find((account) => (account.accountNumber = accountNumber));
+    const accountFind = this.accounts.find((account) => (account.accountNumber === accountNumber));
     return accountFind;
   }
 }
